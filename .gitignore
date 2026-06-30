@@ -16,3 +16,16 @@ venv/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# uv
+.uv-cache/
+
+# SQLite scratch databases
+*.db
+
+# CatBoost / training logs & checkpoints
+catboost_info/
+runs/
+*.tfevents*
+*.pt
+*.cbm
